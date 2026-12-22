@@ -21,6 +21,7 @@ Lightweight, zero-bloat C++ build tools, reflection libraries, and CLI utilities
 | :--- | :---: | :--- | :---: |
 | **[Help_Library](https://github.com/HelpIndustries/Help_Library)** | `hp` | General-purpose C++ library. Core features: metaprogramming, keywords, serializers, TUI, etc. | C++26 |
 | **[Help_Serialize](https://github.com/HelpIndustries/Help_Serialize)** | `hp::ser` | JSON serializer built using C++26 reflection. Included in `Help_Library`. | C++26 |
+| **[Help_CLI](https://github.com/HelpIndustries/Help_CLI)** | `hp` | CLI library. Maps commands, flag aliases, and nested subcommands. | C++20 |
 
 ### CLI Developer Utilities
 
@@ -31,6 +32,8 @@ Lightweight, zero-bloat C++ build tools, reflection libraries, and CLI utilities
 | **[Help_Snip](https://github.com/HelpIndustries/Help_Snip)** | `hsnip` | Snippet manager. Save daily use commands and reuse them without rewriting them. | C++20 |
 | **[Help_Path](https://github.com/HelpIndustries/Help_Path)** | `hp` | System `PATH` tool. Saves any folder or executable directory directly to the system `PATH`. | C++17 |
 | **[Help_Unix](https://github.com/HelpIndustries/Help_Unix)** | `hu` | Unix tool. Reproduces the job of `cat`, `grep`, `wordcount`, `head`, `tail`, `ls`, and `tree`. | C++20 |
+| **[Help_Todo](https://github.com/HelpIndustries/Help_Todo)** | `htodo` | CLI task manager. | C++20 |
+
 
 ---
 
