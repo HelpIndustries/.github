@@ -22,6 +22,7 @@ Lightweight, zero-bloat C++ build tools, reflection libraries, and CLI utilities
 | **[Help_Library](https://github.com/HelpIndustries/Help_Library)** | `hp` | General-purpose C++ library. Core features: metaprogramming, keywords, serializers, TUI, etc. | C++26 |
 | **[Help_Serialize](https://github.com/HelpIndustries/Help_Serialize)** | `hp::ser` | JSON serializer built using C++26 reflection. Included in `Help_Library`. | C++26 |
 | **[Help_CLI](https://github.com/HelpIndustries/Help_CLI)** | `hp` | CLI library. Maps commands, flag aliases, and nested subcommands. | C++20 |
+| **[Help_Test](https://github.com/HelpIndustries/Help_Test)** | `hp` | Test suite library. Register tests and run them. | C++20 |
 
 ### CLI Developer Utilities
 
